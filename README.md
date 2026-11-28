@@ -1,20 +1,22 @@
 <img src="assets/scene-laptop.png" width="100%" alt="cat typing on a laptop: me, debugging"/>
 
-# hi, i'm isssmth
+# hi, i'm ismath!
 
-i build full-stack things with **java, spring boot & react**.
-sometimes they work on the first try. <sub>(this is a lie)</sub>
+CSE (AI) student | Java & Full-Stack Development | Open-Source Enthusiast | Building, breaking, and learning.
 
 <br/>
 
-## about
+## about me
 
-- 🔭 building: _add what you're working on_
-- 🌱 learning: _add what you're learning_
-- 💬 ask me about: java, spring boot, react
-- ⚡ fun fact: _add one_
+Hey! I'm a Computer Science and Engineering (AI) student interested in software development, problem-solving, and exploring how technology can be used to build practical solutions.
 
-<img src="assets/scene-peek.png" width="100%" alt="sad cat peeking from behind a door: me, checking if anyone starred my repo"/>
+I enjoy working with Java, exploring backend development with Spring Boot, and building web applications using React and JavaScript. I'm also familiar with C++, MySQL, and the tools that make development and collaboration easier.
+
+Beyond personal projects, I'm interested in open-source development and contributing to projects that make a difference. I enjoy experimenting with new technologies, participating in hackathons, and learning by building things.
+
+Currently exploring, building, and improving one project at a time.
+
+<img src="assets/scene-peek.png" width="100%" alt="sad cat peeking from behind a door: checking if anyone starred my repo"/>
 
 <br/>
 
@@ -38,8 +40,8 @@ sometimes they work on the first try. <sub>(this is a lie)</sub>
 ## say hi
 
 <a href="https://github.com/isssmth"><img src="assets/icon-github.svg" width="48" alt="GitHub"/></a>&nbsp;
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="assets/icon-linkedin.svg" width="48" alt="LinkedIn"/></a>&nbsp;
-<a href="mailto:YOUR-EMAIL@example.com"><img src="assets/icon-mail.svg" width="48" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/ismath-sulthana"><img src="assets/icon-linkedin.svg" width="48" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:ismath070@gmail.com"><img src="assets/icon-mail.svg" width="48" alt="Email"/></a>
 
 <img src="assets/scene-knife.png" width="100%" alt="tiny kitten holding a knife: me, waiting for you to reply"/>
 
