@@ -2,7 +2,7 @@
 
 # hi, i'm ismath!
 
-CSE (AI) student | Java & Full-Stack Development | Open-Source Enthusiast | Building, breaking, and learning.
+CSE (AI) student | Java & Full-Stack Development | Building, breaking, and learning.
 
 <br/>
 
